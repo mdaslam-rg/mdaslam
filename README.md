@@ -19,7 +19,7 @@ image
 
 Here’s an even more polished and visually captivating GitHub profile that reflects your expertise while adding extra flair and structure:
 
-👋 Hello, World! I’m Md Imran 🎯 DevOps Specialist | Cloud Solutions Architect | Automation Enthusiast
+👋 Hello, World! I’m Md ASLAM🎯 DevOps Specialist | Cloud Solutions Architect | Automation Enthusiast
 
 🌟 Who Am I?
 
